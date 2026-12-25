@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-poison-guard"
+version = "0.1.0"
+description = "Knowledge-base and RAG ingestion sanitizer that catches hidden indirect prompt injections, invisible CSS, Unicode steganography, and markdown exfiltration before vector indexing."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Defences.ai Engineering", email = "info@defences.ai" }
+]
+keywords = ["rag", "ai-agents", "security", "indirect-prompt-injection", "sanitizer", "vector-db"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://defences.ai"
+Repository = "https://github.com/defences-ai/rag-poison-guard"
+Issues = "https://github.com/defences-ai/rag-poison-guard/issues"
+
+[project.scripts]
+rag-poison-guard = "rag_poison_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
