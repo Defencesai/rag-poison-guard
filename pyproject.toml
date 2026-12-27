@@ -32,8 +32,8 @@ dev = ["pytest>=7.0"]
 
 [project.urls]
 Homepage = "https://defences.ai"
-Repository = "https://github.com/defences-ai/rag-poison-guard"
-Issues = "https://github.com/defences-ai/rag-poison-guard/issues"
+Repository = "https://github.com/Defencesai/rag-poison-guard"
+Issues = "https://github.com/Defencesai/rag-poison-guard/issues"
 
 [project.scripts]
 rag-poison-guard = "rag_poison_guard.cli:main"

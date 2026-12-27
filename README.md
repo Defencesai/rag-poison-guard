@@ -71,3 +71,15 @@ Sanitized : examples/poisoned_wiki_doc.md -> clean_wiki.md
 ## License
 
 Apache-2.0 — Built with precision by **[Defences.ai](https://defences.ai)**.
+
+---
+
+## Enterprise, Nexus Pro Packs & Compliance
+
+This repository ships the **Apache-2.0 open-core single-node engine**. For production multi-agent fleets and regulated enterprises, **Defences.ai** offers:
+
+- **Nexus Runtime Pro:** Fleet-wide policy orchestration, distributed kill-switches, RBAC/SSO, and real-time SIEM/SOAR streaming.
+- **Compliance & Audit Export Packs:** Automated evidence bundles mapped to **SOC2, ISO 42001, NIST AI RMF, and the EU AI Act**.
+- **Enterprise Threat & Red-Team Feeds:** 250+ adversarial OWASP Agentic attack probes and continuous prompt/MCP threat signatures.
+
+**Explore Defences.ai:** [https://defences.ai](https://defences.ai) · **Enterprise & Security Lab:** [info@defences.ai](mailto:info@defences.ai)
